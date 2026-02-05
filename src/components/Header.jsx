@@ -5,7 +5,7 @@ const Header = ({searchTerm, setSearchTerm, sortYear, setSortYear, darkMode, set
   return (
     <header>
       <div className='logo'>
-        <h1>Coders Movies</h1>
+        <h1>MoviesBuzz</h1>
               </div>
        <div className='header-controls'>
          <input type="text"
